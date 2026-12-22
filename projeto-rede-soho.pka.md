@@ -181,5 +181,5 @@ Esta seção registra o que eu faria diferente em um ambiente real.
 
 ## Autora
 
-**Rafaella Damas Cordeiro**: Psicóloga em transição para Cibersegurança Defensiva (Blue Team / SecOps).
+**Rafaella Damas Cordeiro**: Suporte Cloud e Cibersegurança Defensiva (Blue Team / SecOps).
 LinkedIn: [rafaella-damas](https://www.linkedin.com/in/rafaella-damas-a29774220)
